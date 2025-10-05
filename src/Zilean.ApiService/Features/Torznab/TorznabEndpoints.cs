@@ -125,6 +125,7 @@ public static class TorznabEndpoints
             Size = Parsing.GetBytes(t.Size),
             Category = GetCategory(t.Category),
             Imdb = Parsing.GetImdbId(t.ImdbId),
+            Languages = t.Languages,
         });
 
         results = query.Limit switch
